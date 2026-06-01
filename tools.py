@@ -7,6 +7,9 @@ from dotenv import load_dotenv
 from rich import print
 load_dotenv()
 tavily=TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
+import streamlit as st
+
+
 @tool
 def web_Search(query:str)->str:
     """Search the web for recent and reliable information on a topic . Returns Titles , URLs and snippets."""
